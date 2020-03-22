@@ -51,7 +51,7 @@ The results are ordered from the most recent to the most oldest.
 
 ## Get flights between a date range
 
-`GET {{ROOT_URI}}/api?before_arrival_date={date}&after_arrival_date={date}
+`GET {{ROOT_URI}}/api?before_arrival_date={date}&after_arrival_date={date}`
 
 This API call gets all the flights between a date range, it requires the `before_arrival_date` and `after_arrival_date` query params.
 
