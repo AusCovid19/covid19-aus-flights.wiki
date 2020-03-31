@@ -4,7 +4,7 @@ This page describes the API calls you can perform on the application.
 
 Please credit the original author (Eric Jiang, https://github.com/ericjiang97 ) when using this API.
 
-ROOT URI: [https://covid19-aus-flights.appspot.com](https://covid19-aus-flights.appspot.com)
+ROOT URI: [https://covid19-flights.ericjiang.dev](https://covid19-flights.ericjiang.dev)
 
 ## Get all flights
 
